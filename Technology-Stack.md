@@ -10,6 +10,8 @@ Written in ES6+, [babel](https://babeljs.io/) is used for transpiling down to ES
 
 [JWT](https://jwt.io/) is used for authentication. The package [jsonwebtoken](https://www.npmjs.com/package/jsonwebtoken) is utilized.
 
+[Passport](http://www.passportjs.org/) is used for user authentication.
+
 ## Style Checking and Best Practices
 
 This project Uses [eslint](https://eslint.org/) which was configured to use [Airbnb-base](https://www.npmjs.com/package/eslint-config-airbnb-base) rules for style checking.
@@ -27,6 +29,9 @@ This project uses [JsDoc](http://usejsdoc.org/) for (exportable) code comments.
 ## Resources
 
 > * [Getting Started with Node, Express and Postgres Using Sequelize](https://scotch.io/tutorials/getting-started-with-node-express-and-postgres-using-sequelize)
+
+> * [Easy Node Authentication: Setup and Local](https://scotch.io/tutorials/easy-node-authentication-setup-and-local)
+> * [OAuth Login (Passport.js) Tutorial #1 - What is OAuth?](https://www.youtube.com/watch?v=sakQbeRjgwg&index=0&list=PL4cUxeGkcC9jdm7QX143aMLAqyM-jTZ2x)
 
 > * [Postgres Guide](http://postgresguide.com/)
 > * [Postgres Tutorial](http://www.postgresqltutorial.com/)  
